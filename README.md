@@ -67,7 +67,6 @@ An offline-first Indian Rupee cash counter for notes and coins.
 
 <a href="https://github.com/Dr-SuBZeRo/CashQ/releases/latest"><img src="https://img.shields.io/github/v/release/Dr-SuBZeRo/CashQ?display_name=tag&label=Latest&style=flat-square&color=0F766E" alt="CashQ latest release" /></a>
 
-<a href="https://github.com/Dr-SuBZeRo/WalletQ/releases/latest"><img src="https://img.shields.io/github/v/release/Dr-SuBZeRo/WalletQ?display_name=tag&label=Latest&style=flat-square&color=0F766E" alt="WalletQ latest release" /></a>
 
 - Live denomination totals and Indian number formatting.
 - Notes-only and configurable coin counting.
@@ -85,6 +84,8 @@ An offline-first Indian Rupee cash counter for notes and coins.
 **Personal finance. Independent profiles. Complete control.**
 
 A free, open-source, privacy-focused Android personal finance application.
+
+<a href="https://github.com/Dr-SuBZeRo/WalletQ/releases/latest"><img src="https://img.shields.io/github/v/release/Dr-SuBZeRo/WalletQ?display_name=tag&label=Latest&style=flat-square&color=0F766E" alt="WalletQ latest release" /></a>
 
 - Independent profile isolation, accounts, transactions, and transfers.
 - Ledger-oriented accounting, reversals, and precision-aware multi-currency money.
