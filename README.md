@@ -1,7 +1,5 @@
 <div align="center">
 
-<a href="https://dr-subzero.github.io/"><img src="https://img.shields.io/badge/Developer%20Website-SuBZeRo-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SuBZeRo developer website" /></a>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:050816,35:0B3152,70:0F766E,100:38BDF8&text=SuBZeRo&fontColor=F8FAFC&fontSize=72&fontAlignY=38&desc=PHYSICIAN%20%7C%20ANDROID%20DEVELOPER%20%7C%20PRODUCT%20BUILDER&descAlignY=59&descSize=15&animation=twinkling" width="100%" alt="SuBZeRo profile banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Building+useful+Android+software.;Turning+real+problems+into+practical+tools.;Kotlin+%7C+Jetpack+Compose+%7C+Material+3.;Thoughtful+engineering.+Useful+products." alt="Animated introduction" />
@@ -69,6 +67,8 @@ An offline-first Indian Rupee cash counter for notes and coins.
 
 <a href="https://github.com/Dr-SuBZeRo/CashQ/releases/latest"><img src="https://img.shields.io/github/v/release/Dr-SuBZeRo/CashQ?display_name=tag&label=Latest&style=flat-square&color=0F766E" alt="CashQ latest release" /></a>
 
+<a href="https://github.com/Dr-SuBZeRo/WalletQ/releases/latest"><img src="https://img.shields.io/github/v/release/Dr-SuBZeRo/WalletQ?display_name=tag&label=Latest&style=flat-square&color=0F766E" alt="WalletQ latest release" /></a>
+
 - Live denomination totals and Indian number formatting.
 - Notes-only and configurable coin counting.
 - Saved counting sessions and history.
@@ -94,21 +94,7 @@ A free, open-source, privacy-focused Android personal finance application.
 [Repository](https://github.com/Dr-SuBZeRo/WalletQ) | [Releases](https://github.com/Dr-SuBZeRo/WalletQ/releases)
 
 </td>
-<td width="50%" valign="top">
 
-### [StockQ](https://github.com/Dr-SuBZeRo/StockQ)
-**Practical stock management for Indian businesses.**
-
-An offline-first native Android inventory and purchasing application for retailers, wholesalers, and shopkeepers.
-
-- Product catalogue, stock movements, and inventory valuation.
-- Purchase entries, supplier records, and supplier price comparison.
-- Reorder recommendations and low-stock visibility.
-- Tamil/English direction and user-controlled backup/restore workflow.
-
-[Repository](https://github.com/Dr-SuBZeRo/StockQ)
-
-</td>
 </tr>
 </table>
 
@@ -116,6 +102,7 @@ An offline-first native Android inventory and purchasing application for retaile
 
 | Project | Focus | Public status |
 |:--|:--|:--|
+| [StockQ](https://github.com/Dr-SuBZeRo/StockQ) | Retail inventory, purchasing, supplier workflows, and stock ledger | Active development / integration |
 | [ClinicQ](https://github.com/Dr-SuBZeRo/ClinicQ) | Clinic operations, appointments, patients, and finance | Early development / foundation stage |
 | [MargiQ for Windows](https://github.com/Dr-SuBZeRo/MargiQ/issues/4) | Shared Android and desktop direction | Proposed |
 | [Environment Deep Cleaner](https://github.com/Dr-SuBZeRo/Environment-Deep-Cleaner) | Windows environment and services auditing utilities | Active maintenance; PowerShell 5.1 compatibility fixes |
