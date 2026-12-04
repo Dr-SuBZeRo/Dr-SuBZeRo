@@ -82,29 +82,29 @@ An offline-first Indian Rupee cash counter for notes and coins.
 <td width="50%" valign="top">
 
 ### [WalletQ](https://github.com/Dr-SuBZeRo/WalletQ)
-**Personal finance. Household finance. Complete control.**
+**Personal finance. Independent profiles. Complete control.**
 
-A free, privacy-focused Android personal and household finance project.
+A free, open-source, privacy-focused Android personal finance application.
 
-- Local-first financial records and money model.
-- Personal and household ownership foundations.
-- Ledger-oriented domain logic and checked arithmetic.
-- Implemented foundations separated from planned workflows.
+- Independent profile isolation, accounts, transactions, and transfers.
+- Ledger-oriented accounting, reversals, and precision-aware multi-currency money.
+- Budget calculations and financial reports with spending analysis.
+- Recent work: interactive budget insights and offline manual exchange-rate management.
 
-[Repository](https://github.com/Dr-SuBZeRo/WalletQ)
+[Repository](https://github.com/Dr-SuBZeRo/WalletQ) | [Releases](https://github.com/Dr-SuBZeRo/WalletQ/releases)
 
 </td>
 <td width="50%" valign="top">
 
 ### [StockQ](https://github.com/Dr-SuBZeRo/StockQ)
-**Practical stock management for small businesses.**
+**Practical stock management for Indian businesses.**
 
-An offline-first inventory and purchasing project for Indian retailers and shopkeepers.
+An offline-first native Android inventory and purchasing application for retailers, wholesalers, and shopkeepers.
 
-- Product catalogue and stock movement workflows.
-- Purchase and supplier records.
-- Supplier comparison and reorder planning.
-- User-controlled local backup direction.
+- Product catalogue, stock movements, and inventory valuation.
+- Purchase entries, supplier records, and supplier price comparison.
+- Reorder recommendations and low-stock visibility.
+- Tamil/English direction and user-controlled backup/restore workflow.
 
 [Repository](https://github.com/Dr-SuBZeRo/StockQ)
 
@@ -116,10 +116,23 @@ An offline-first inventory and purchasing project for Indian retailers and shopk
 
 | Project | Focus | Public status |
 |:--|:--|:--|
-| [ClinicQ](https://github.com/Dr-SuBZeRo/ClinicQ) | Clinic operations, appointments, patients, and finance | Architecture and project foundation |
+| [ClinicQ](https://github.com/Dr-SuBZeRo/ClinicQ) | Clinic operations, appointments, patients, and finance | Early development / foundation stage |
 | [MargiQ for Windows](https://github.com/Dr-SuBZeRo/MargiQ/issues/4) | Shared Android and desktop direction | Proposed |
+| [Environment Deep Cleaner](https://github.com/Dr-SuBZeRo/Environment-Deep-Cleaner) | Windows environment and services auditing utilities | Active maintenance; PowerShell 5.1 compatibility fixes |
 
 A documented plan or domain foundation is not the same as a finished user-facing feature.
+
+## Recent engineering updates
+
+- **MargiQ:** v2.3.1 release preparation, F-Droid metadata specification, and publishing documentation; the README now focuses on the product rather than a promotional poster gallery.
+- **CashQ:** v1.2.0 work covering branded multi-format sharing, navigation, quantity-input fixes, and release/version automation.
+- **StockQ:** major application integration checkpoint covering business modules, atomic ledger work, UI/navigation, and verification; follow-up quotation conversion correction.
+- **WalletQ:** budget calculation and dashboard work, profile-isolation hardening, offline manual exchange-rate management, and v1.0.2 release preparation.
+- **Developer website:** release archive layout and release-note rendering improvements, with automatic refresh of published GitHub releases.
+- **Publishing operations:** central app registry entries and shared release, store-listing, and changelog templates for MargiQ, CashQ, WalletQ, StockQ, and ClinicQ.
+- **Windows tooling:** Environment Deep Cleaner maintenance, including PowerShell 5.1 parser and collection-conversion compatibility fixes.
+
+See each repository's commit history and release notes for the authoritative implementation details.
 
 ## Technology
 
@@ -133,6 +146,7 @@ A documented plan or domain foundation is not the same as a finished user-facing
 | Background work | WorkManager |
 | Quality | Unit tests, validation, Android Lint |
 | Collaboration | Git, GitHub, issue tracking, release documentation |
+| Windows tooling | PowerShell 5.1 compatibility and system auditing |
 
 <div align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,gradle,git,github&theme=dark" alt="Kotlin, Android Studio, Gradle, Git and GitHub" /></div>
 
