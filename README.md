@@ -151,7 +151,7 @@ See each repository's commit history and release notes for the authoritative imp
 <div align="center">
 
 <a href="https://github.com/Dr-SuBZeRo"><img src="https://img.shields.io/github/followers/Dr-SuBZeRo?label=Followers&style=for-the-badge&logo=github&color=0F766E" alt="GitHub followers" /></a>
-<a href="https://github.com/Dr-SuBZeRo?tab=repositories"><img src="https://img.shields.io/github/repos/Dr-SuBZeRo?label=Public%20repositories&style=for-the-badge&logo=github&color=123B5D" alt="Public repositories" /></a>
+<a href="https://github.com/Dr-SuBZeRo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-123B5D?style=for-the-badge&logo=github" alt="Explore public repositories" /></a>
 
 <br/><br/>
 
