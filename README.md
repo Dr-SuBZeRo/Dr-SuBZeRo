@@ -149,17 +149,30 @@ See each repository's commit history and release notes for the authoritative imp
 ## GitHub activity
 
 <div align="center">
+
 <a href="https://github.com/Dr-SuBZeRo"><img src="https://img.shields.io/github/followers/Dr-SuBZeRo?label=Followers&style=for-the-badge&logo=github&color=0F766E" alt="GitHub followers" /></a>
 <a href="https://github.com/Dr-SuBZeRo?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-123B5D?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
+
 <br/><br/>
+
+<a href="https://github.com/Dr-SuBZeRo"><img src="https://github-readme-stats.vercel.app/api?username=Dr-SuBZeRo&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="Live GitHub account statistics" /></a>
+
+<br/><br/>
+
+<a href="https://github.com/Dr-SuBZeRo"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Dr-SuBZeRo&theme=github-compact&hide_border=true&area=true" width="100%" alt="Automatically updated GitHub contribution activity graph" /></a>
+
+<br/><br/>
+
 <a href="https://streak-stats.demolab.com/?user=Dr-SuBZeRo"><img src="https://streak-stats.demolab.com?user=Dr-SuBZeRo&hide_border=true&theme=transparent&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" /></a>
+
 <br/><br/>
+
 <a href="https://github.com/Dr-SuBZeRo/MargiQ"><img src="https://img.shields.io/github/stars/Dr-SuBZeRo/MargiQ?style=for-the-badge&logo=github&label=MargiQ&color=0F766E" alt="MargiQ stars" /></a>
 <a href="https://github.com/Dr-SuBZeRo/CashQ"><img src="https://img.shields.io/github/stars/Dr-SuBZeRo/CashQ?style=for-the-badge&logo=github&label=CashQ&color=123B5D" alt="CashQ stars" /></a>
 <a href="https://github.com/Dr-SuBZeRo/WalletQ"><img src="https://img.shields.io/github/stars/Dr-SuBZeRo/WalletQ?style=for-the-badge&logo=github&label=WalletQ&color=0F766E" alt="WalletQ stars" /></a>
 </div>
 
-<sub>Third-party profile widgets may be unavailable or delayed. GitHub itself remains the source of truth for repository and contribution data.</sub>
+<sub>Statistics, contribution activity, streaks, followers, and repository stars are rendered from live GitHub data by external widgets. Updates may be cached or delayed by those services; GitHub remains the source of truth.</sub>
 
 ## Current direction
 
