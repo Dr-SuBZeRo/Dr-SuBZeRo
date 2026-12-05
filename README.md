@@ -155,7 +155,7 @@ See each repository's commit history and release notes for the authoritative imp
 
 <br/><br/>
 
-<a href="https://streak-stats.demolab.com/?user=Dr-SuBZeRo"><img src="https://streak-stats.demolab.com?user=Dr-SuBZeRo&hide_border=true&theme=transparent&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak and contribution totals" /></a>
+<a href="https://streak-stats.demolab.com/?user=Dr-SuBZeRo"><img src="https://streak-stats.demolab.com/?user=Dr-SuBZeRo&hide_border=true&theme=transparent&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&v=2" alt="GitHub contribution streak and contribution totals" /></a>
 
 <br/><br/>
 
