@@ -89,8 +89,9 @@ A free, open-source, privacy-focused Android personal finance application.
 
 - Independent profile isolation, accounts, transactions, and transfers.
 - Ledger-oriented accounting, reversals, and precision-aware multi-currency money.
-- Budget calculations and financial reports with spending analysis.
-- Recent work: interactive budget insights and offline manual exchange-rate management.
+- Monthly budgets, spending insights, and financial reports.
+- Encrypted local backup/restore and individual profile export, merge, and replace.
+- Offline manual exchange-rate management.
 
 [Repository](https://github.com/Dr-SuBZeRo/WalletQ) | [Releases](https://github.com/Dr-SuBZeRo/WalletQ/releases)
 
@@ -106,19 +107,20 @@ A free, open-source, privacy-focused Android personal finance application.
 | [StockQ](https://github.com/Dr-SuBZeRo/StockQ) | Retail inventory, purchasing, supplier workflows, and stock ledger | Active development / integration |
 | [ClinicQ](https://github.com/Dr-SuBZeRo/ClinicQ) | Clinic operations, appointments, patients, and finance | Early development / foundation stage |
 | [MargiQ for Windows](https://github.com/Dr-SuBZeRo/MargiQ/issues/4) | Shared Android and desktop direction | Proposed |
-| [Environment Deep Cleaner](https://github.com/Dr-SuBZeRo/Environment-Deep-Cleaner) | Windows environment and services auditing utilities | Active maintenance; PowerShell 5.1 compatibility fixes |
+| [Environment Deep Cleaner](https://github.com/Dr-SuBZeRo/Environment-Deep-Cleaner) | Windows system auditing and focused cleanup utilities | Active maintenance; Auditor 1.0.3, Deep Cleaner 2.0.1, Developer Cleaner 3.0.1 |
 
 A documented plan or domain foundation is not the same as a finished user-facing feature.
 
 ## Recent engineering updates
 
-- **MargiQ:** v2.3.1 release preparation, F-Droid metadata specification, and publishing documentation; the README now focuses on the product rather than a promotional poster gallery.
+- **WalletQ v1.1.0:** encrypted full-app backup/restore, individual profile export/import with create-new, merge, and replace handling, R8/ProGuard configuration, and a consolidated documentation audit. Existing finance workflows include profile isolation, budgets, reports, and manual offline exchange rates.
+- **Developer website:** homepage and product-catalogue version labels now follow GitHub Releases automatically; latest-version badges are generated from published releases. Holographic product-card effects were restored and scoped to the catalogue to avoid affecting the homepage animation.
+- **Environment Deep Cleaner:** consolidated the three maintained PowerShell tools, removed superseded auditor copies and outdated release notes, documented System Auditor v1.0.3, and corrected Apache-2.0 license recognition.
+- **Open-source curation:** maintained Android and Kotlin discovery-list repositories, including automated refreshes of stars, links, and metadata in the open-source Android apps catalogue.
+- **Publishing operations:** central app registry entries and shared release, store-listing, and changelog templates for MargiQ, CashQ, WalletQ, StockQ, and ClinicQ.
+- **MargiQ:** v2.3.1 release preparation and F-Droid metadata specification.
 - **CashQ:** v1.2.0 work covering branded multi-format sharing, navigation, quantity-input fixes, and release/version automation.
 - **StockQ:** major application integration checkpoint covering business modules, atomic ledger work, UI/navigation, and verification; follow-up quotation conversion correction.
-- **WalletQ:** budget calculation and dashboard work, profile-isolation hardening, offline manual exchange-rate management, and v1.0.2 release preparation.
-- **Developer website:** release archive layout and release-note rendering improvements, with automatic refresh of published GitHub releases.
-- **Publishing operations:** central app registry entries and shared release, store-listing, and changelog templates for MargiQ, CashQ, WalletQ, StockQ, and ClinicQ.
-- **Windows tooling:** Environment Deep Cleaner maintenance, including PowerShell 5.1 parser and collection-conversion compatibility fixes.
 
 See each repository's commit history and release notes for the authoritative implementation details.
 
