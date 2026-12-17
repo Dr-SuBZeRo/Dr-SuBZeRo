@@ -3,7 +3,7 @@
 **Owner:** SuBZeRo  
 **Portfolio:** https://github.com/Dr-SuBZeRo  
 **Developer website:** https://dr-subzero.github.io/  
-**Last reviewed:** 20 November 2026
+**Last reviewed:** 17 December 2026
 
 ## Purpose
 
@@ -36,6 +36,7 @@ These are product goals. Each repository must document its actual permissions, n
 ### Phase 1 — Profile and discovery
 - [x] Refresh profile README with all four featured products.
 - [x] Separate active projects from work in progress.
+- [x] Add CertQ as an active pre-release project across the profile and website.
 - [x] Link developer website and project repositories.
 - [ ] Pin the six most useful repositories.
 - [ ] Review GitHub profile name, bio, location, website, and social preview.
