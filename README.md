@@ -104,7 +104,7 @@ A free, open-source, privacy-focused Android personal finance application.
 
 | Project | Focus | Public status |
 |:--|:--|:--|
-| [CertQ](https://github.com/Dr-SuBZeRo/CertQ) | Offline-first medical certificate workflows, practitioner/institute/patient management and PDF issuance | Active development · pre-release; Milestone 3C implementation on main; clinical wording and physical PDF review pending |
+| [CertQ](https://github.com/Dr-SuBZeRo/CertQ) | Offline-first medical certificate workflows, practitioner/institute/patient management and PDF issuance | Active development · `v0.1.0-dev` debug pre-release available; not for real patient data; clinical wording and physical PDF review pending |
 | [StockQ](https://github.com/Dr-SuBZeRo/StockQ) | Retail inventory, purchasing, supplier workflows, and stock ledger | Active development / integration |
 | [ClinicQ](https://github.com/Dr-SuBZeRo/ClinicQ) | Clinic operations, appointments, patients, and finance | Early development / foundation stage |
 | [MargiQ for Windows](https://github.com/Dr-SuBZeRo/MargiQ/issues/4) | Shared Android and desktop direction | Proposed |
@@ -114,7 +114,7 @@ A documented plan or domain foundation is not the same as a finished user-facing
 
 ## Recent engineering updates
 
-- **CertQ:** Milestone 3C versioned certificate template engine and nine-type clinical wording reconstruction committed to the public repository. The app remains pre-release; wording requires practising-doctor review and physical-device PDF acceptance. No production release is published.
+- **CertQ:** Published the `v0.1.0-dev` development/debug pre-release with a SHA-256 checksum. Recent work includes the nine certificate workflows, patient and certificate experience refinements, immutable issuance/PDF foundations, and the unified Clinical Bento interface across the app. It remains pre-release: wording requires practising-doctor review and PDF/print acceptance on physical devices. The debug APK is not for real patient data or production use.
 - **WalletQ v1.1.0:** encrypted full-app backup/restore, individual profile export/import with create-new, merge, and replace handling, R8/ProGuard configuration, and a consolidated documentation audit. Existing finance workflows include profile isolation, budgets, reports, and manual offline exchange rates.
 - **Developer website:** homepage and product-catalogue version labels now follow GitHub Releases automatically; latest-version badges are generated from published releases. Holographic product-card effects were restored and scoped to the catalogue to avoid affecting the homepage animation.
 - **Environment Deep Cleaner:** consolidated the three maintained PowerShell tools, removed superseded auditor copies and outdated release notes, documented System Auditor v1.0.3, and corrected Apache-2.0 license recognition.
